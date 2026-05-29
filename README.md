@@ -1,5 +1,7 @@
 # agent-skills-playbook
 
+[![License: MIT](https://img.shields.io/github/license/m00kk/agent-skills-playbook)](LICENSE)
+
 Agent Skills for [Cursor](https://cursor.com), [Claude Code](https://docs.anthropic.com/en/docs/claude-code/skills), and other [agentskills.io](https://agentskills.io)-compatible tools.
 
 ## Install
@@ -41,4 +43,4 @@ skills/<skill-name>/SKILL.md
 
 ## License
 
-MIT
+Licensed under the [MIT License](LICENSE).
